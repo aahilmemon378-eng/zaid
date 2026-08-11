@@ -1,0 +1,15 @@
+This is a big build — I'll create it as a complete single-file site (homepage, product cards, product detail view, cart, and an admin panel to add/edit products), using the same MHK Mart red/yellow branding from your poster for consistency, with the discount auto-calculated wherever a price appears.This is a fully working single-file site — open it in a browser to try it live. What's in it:
+
+**Homepage** — sticky header with logo, search bar, cart icon with live count; hero sale banner; scrollable category chips (Grocery, Food & Beverages, Household, Personal Care, Snacks, Daily Essentials, Offers); featured products grid; a mega-offers strip.
+
+**Product cards** — photo, name, category, MRP with strikethrough, sale price, auto-calculated discount badge, "Add to Cart" and "Buy Now" buttons, low-stock/out-of-stock badges.
+
+**Product detail page** — click any product to open a full-page view with large image, price breakdown, description, live stock status, quantity selector, and cart actions.
+
+**Cart** — slide-in drawer with quantity controls, remove, running total, and a checkout button that shows an order-confirmation screen.
+
+**Admin panel** — click "Admin Panel" in the nav to add or edit products (name, category, photo URL, description, MRP, sale price, stock, offer flag). Discount % is calculated live as you type, and every change instantly reflects on the storefront and product table.
+
+It ships with 12 sample products across all categories so you can see it working right away — replace the photo URLs and details through the Admin panel with your real inventory. All prices use ₹ throughout, and it's fully responsive down to mobile (try resizing the window, or the ☰ menu on small screens).
+
+A couple of notes since this is a static file: the cart and any admin edits reset on page refresh (no backend/database is wired up), and "checkout" just shows a confirmation — there's no real payment processing. If you want this connected to a real database, image uploads, and actual checkout, that would need a backend (e.g., a Node/PHP server with a database) — happy to help plan that next if you want to take it further.
